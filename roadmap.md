@@ -1,6 +1,6 @@
-# Administration Sellfy
-- [ ] Créer la page et ses actions administrateur.
-- [ ] Protéger la route et ajouter le lien réservé aux administrateurs.
-- [ ] Déployer les fonctions modifiées.
-- [ ] Tester les niveaux, récompenses et l’accès à la page.
-- [ ] Publier et vérifier le résultat public.
+# Simplification abonnements numériques
+- [ ] Garder le catalogue, la fiche d’offre, Mes abonnements, l’espace vendeur et l’authentification Pi.
+- [ ] Retirer les services hors abonnement des pages, routes, menus, composants et fonctions.
+- [ ] Rendre les paiements et renouvellements d’abonnement vérifiés et enregistrés côté serveur.
+- [ ] Supprimer définitivement les tables hors périmètre, en gardant profils, rôles et données d’abonnement.
+- [ ] Régénérer les types, lancer les tests et vérifier la compilation et l’aperçu.
